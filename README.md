@@ -1,16 +1,47 @@
-# React + Vite
+# 🌍 X-Countries
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application built using **Vite** that displays a list of countries along with their flags using the public API from [XCountries Backend](https://xcountries-backend.labs.crio.do/all).  
+Each country is shown in a card with a uniform flag size and name below it.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+✅ Fetches live country data from API  
+✅ Displays flag and country name in a responsive grid layout  
+✅ Separate reusable components (`CountryList`, `CountryCard`)  
+✅ Modular CSS styling using `.module.css`  
+✅ Proper error handling with descriptive console messages  
+✅ Accessibility-friendly with `alt` text for every flag
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18**
+- **Vite** (for fast development and build)
+- **CSS Modules**
+- **Fetch API** (for data fetching)
+
+---
+
+## 📦 API Used
+
+> **Endpoint:** [https://xcountries-backend.labs.crio.do/all](https://xcountries-backend.labs.crio.do/all)
+
+### Example Response:
+
+```json
+[
+  {
+    "name": "Afghanistan",
+    "flag": "https://flagcdn.com/w320/af.png",
+    "abbr": "af"
+  },
+  {
+    "name": "Albania",
+    "flag": "https://flagcdn.com/w320/al.png",
+    "abbr": "al"
+  }
+]
+```
